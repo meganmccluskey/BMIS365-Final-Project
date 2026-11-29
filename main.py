@@ -1,3 +1,4 @@
+
 import grooming
 import reports
 
@@ -19,6 +20,7 @@ def show_menu():
 def main():
     grooming.load_customers()
     grooming.load_appointments()
+    grooming.load_scheduled_appointments()
 
     choice = ""
 
@@ -34,10 +36,10 @@ def main():
             grooming.add_customer()
 
         elif choice == "3":
-            print("Coming soon!")
+            grooming.schedule_appointment()
 
         elif choice == "4":
-            print("Coming soon!")
+            grooming.view_appointments()
 
         elif choice == "5":
             grooming.record_service()
@@ -51,8 +53,11 @@ def main():
         elif choice == "8":
             grooming.save_customers()
             grooming.save_appointments()
+            grooming.save_scheduled_appointments()
+
             print("Customer information saved!")
             print("Appointment transactions saved!")
+            print("Scheduled appointments saved!")
             print("Thank you for using Paws & Bubbles!")
 
         else:
