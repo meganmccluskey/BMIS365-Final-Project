@@ -1,11 +1,10 @@
-
-# Paws & Bubbles Pet Grooming Manager
 # Simulates weekly appointment demand
 
 import random
+import matplotlib.pyplot as plt
 
 
-# Simulation settings
+# Simulation 
 DAYS_OPEN = 5             # Number of days the business is open each week
 MIN_REQUESTS = 1          # Minimum appointment requests per day
 MAX_REQUESTS = 7          # Maximum appointment requests per day
@@ -28,7 +27,7 @@ def simulate_week(weekly_capacity):
     return unscheduled_requests
 
 
-# Calculates the average unscheduled requests
+# Calculates average unscheduled requests
 def average_unscheduled_requests(weekly_capacity, trials):
     total = 0
 
@@ -56,8 +55,7 @@ def run_simulation():
 
         print(capacity, "             ", average)
 
-    # Finds the smallest capacity with fewer than
-    # one unscheduled request per week on average
+    # Finds the smallest capacity with fewer than one unscheduled request per week on average
     recommended = 0
 
     for i in range(len(options)):
@@ -73,3 +71,14 @@ def run_simulation():
         print("Offer", recommended, "appointment slots per week.")
         print("This is the smallest option averaging fewer")
         print("than one unscheduled request per week.")
+
+    # Creates a chart of the simulation results
+    plt.figure()
+    plt.bar(options, results)
+
+    plt.title("Weekly Unscheduled Appointment Requests")
+    plt.xlabel("Weekly Appointment Slots")
+    plt.ylabel("Average Unscheduled Requests")
+
+    plt.savefig("simulation_results.png")
+    plt.show()
