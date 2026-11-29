@@ -1,6 +1,7 @@
 
 import grooming
 import reports
+import simulation
 
 
 # Displays the menu
@@ -14,6 +15,7 @@ def show_menu():
     print("6. Sales report")
     print("7. View charts")
     print("8. Save and exit")
+    print("9. Run appointment simulation")
 
 
 # Runs the main menu
@@ -27,7 +29,7 @@ def main():
     while choice != "8":
         show_menu()
 
-        choice = input("\nEnter your choice (1-8): ")
+        choice = input("\nEnter your choice (1-9): ")
 
         if choice == "1":
             grooming.view_customers()
@@ -60,9 +62,12 @@ def main():
             print("Scheduled appointments saved!")
             print("Thank you for using Paws & Bubbles!")
 
+        elif choice == "9":
+            simulation.run_simulation()
+
         else:
-            print("Invalid choice. Please select an option from 1-8.")
+            print("Invalid choice. Please select an option from 1-9.")
 
 
-# Start the program.
+# Start the program
 main()
