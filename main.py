@@ -3,7 +3,6 @@ import grooming
 import reports
 import simulation
 
-
 # Displays the menu
 def show_menu():
     print("\n===== PAWS & BUBBLES PET GROOMING =====")
@@ -67,7 +66,6 @@ def main():
 
         else:
             print("Invalid choice. Please select an option from 1-9.")
-
 
 # Start the program
 main()

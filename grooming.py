@@ -1,4 +1,3 @@
-
 # Customer names and their pets
 customers = {
     101: {"name": "Ryland Grace", "pet": "Rocky",
@@ -11,15 +10,13 @@ customers = {
           "type": "Dog", "breed": "Corgi"}
 }
 
-
 # Completed grooming transactions
 appointments = []
 
 # Scheduled grooming appointments
 scheduled_appointments = []
 
-
-# Loads customer information from the CSV file
+# Loads customer info from the CSV file
 def load_customers():
     with open("customers.csv", "r") as f:
         line_number = 0
@@ -40,8 +37,7 @@ def load_customers():
                     "breed": values[4].strip()
                 }
 
-
-# Saves customer information to the CSV file
+# Saves customer info to the CSV file
 def save_customers():
     with open("customers.csv", "w") as f:
         f.write("customer_id,customer_name,pet_name,pet_type,pet_breed\n")
@@ -52,7 +48,6 @@ def save_customers():
             f.write(customers[customer_id]["pet"] + ",")
             f.write(customers[customer_id]["type"] + ",")
             f.write(customers[customer_id]["breed"] + "\n")
-
 
 # Loads appointment transactions from the CSV file
 def load_appointments():
@@ -76,7 +71,6 @@ def load_appointments():
 
                 appointments.append(appointment)
 
-
 # Saves appointment transactions to the CSV file
 def save_appointments():
     with open("appointments.csv", "w") as f:
@@ -88,7 +82,6 @@ def save_appointments():
             f.write(appointment["pet_name"] + ",")
             f.write(appointment["service"] + ",")
             f.write(str(appointment["price"]) + "\n")
-
 
 # Loads scheduled appointments from CSV
 def load_scheduled_appointments():
@@ -111,7 +104,6 @@ def load_scheduled_appointments():
 
                 scheduled_appointments.append(appointment)
 
-
 # Saves scheduled appointments to CSV
 def save_scheduled_appointments():
     with open("scheduled_appointments.csv", "w") as f:
@@ -122,7 +114,6 @@ def save_scheduled_appointments():
             f.write(str(appointment["customer_id"]) + ",")
             f.write(appointment["pet_name"] + ",")
             f.write(appointment["service"] + "\n")
-
 
 # Records a completed grooming service
 def record_service():
@@ -182,8 +173,6 @@ def record_service():
     appointments.append(appointment)
 
     print("Completed service recorded successfully!")
-    print("Appointments:", appointments)
-
 
 # Adds or updates customers
 def add_customer():
@@ -226,7 +215,6 @@ def add_customer():
 
             print("Customer information added successfully!")
 
-
 # Displays all customers and their pets
 def view_customers():
     print("\n===== CUSTOMER LIST =====")
@@ -238,7 +226,6 @@ def view_customers():
         print("Pet Name:", customers[customer_id]["pet"])
         print("Pet Type:", customers[customer_id]["type"])
         print("Pet Breed:", customers[customer_id]["breed"])
-
 
 # Schedules a grooming appointment
 def schedule_appointment():
@@ -279,7 +266,6 @@ def schedule_appointment():
     scheduled_appointments.append(appointment)
 
     print("Appointment scheduled successfully!")
-
 
 # Displays scheduled appointments
 def view_appointments():
