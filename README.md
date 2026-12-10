@@ -6,14 +6,22 @@ Paws & Bubbles is a small pet grooming business that needs a simple way to organ
 ## Business Question
 Which grooming services generate the most revenue, and how many appointments should the business expect each week?
 
+
 ## How to Run
-1. Download or clone the project from GitHub.
-2. Open the project folder in VS Code.
-3. Make sure all Python files and CSV files are saved in the same folder.
-4. Install matplotlib by running `pip install matplotlib` in the terminal.
-5. Run `main.py`.
-6. Choose an option from the menu.
-7. Select option 8 to save your information and exit.
+
+1. Clone the repository:
+   git clone [BMIS365-Final-Project](https://github.com/meganmccluskey/BMIS365-Final-Project)
+
+2. Open the project folder:
+   cd YOUR-REPOSITORY-NAME
+
+3. Install the required library:
+   pip install matplotlib
+
+4. Run the application:
+   python main.py
+
+5. Choose an option from the menu. Select option 8 to save your information and exit.
 
 ## Menu Options
 1. View customers and pets
