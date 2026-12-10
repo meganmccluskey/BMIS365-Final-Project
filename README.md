@@ -10,10 +10,10 @@ Which grooming services generate the most revenue, and how many appointments sho
 ## How to Run
 
 1. Clone the repository:
-   git clone [BMIS365-Final-Project](https://github.com/meganmccluskey/BMIS365-Final-Project)
+   git clone https://github.com/meganmccluskey/BMIS365-Final-Project
 
 2. Open the project folder:
-   cd YOUR-REPOSITORY-NAME
+   cd BMIS365-Final-Project
 
 3. Install the required library:
    pip install matplotlib
@@ -53,9 +53,9 @@ This chart shows how many grooming appointments were completed each day, helping
 - `revenue_by_service.png` - Bar chart showing revenue by grooming service.
 - `appointments_by_day.png` - Line chart showing appointments by day.
 - `README.md` - Provides project information and instructions.
-- simulation.py - Runs the weekly appointment demand simulation.
-- simulation_results.png - Displays the simulation results.
-- scheduled_appointments.csv - Stores scheduled appointments. 
+- `simulation.py` - Runs the weekly appointment demand simulation.
+- `simulation_results.png` - Displays the simulation results.
+- `scheduled_appointments.csv` - Stores scheduled appointments. 
 
 ## Simulation
 
@@ -73,7 +73,7 @@ The simulation measures the average number of appointment requests that cannot b
 
 **Recommendation:** The program suggests how many appointment slots the business should offer each week to keep the number of missed appointment requests below one on average. This helps the business decide how many customers it can accommodate each week.
 
-**Assumtion:** The simulation assumes that every business day receives between 1 and 7 appointment requests.
+**Assumption:** The simulation assumes that every business day receives between 1 and 7 appointment requests.
 In real life, customer demand may vary on the day of the week, season, and type of grooming service.
 
 ## Author
